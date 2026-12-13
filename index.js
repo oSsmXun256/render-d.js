@@ -5,10 +5,6 @@ const client = new Client({
   ,partials: [Partials.Channel] });
 const { ApplicationCommandType, ApplicationCommandOptionType } = require('discord.js');
 const { ActionRowBuilder, MessageActionRow, ButtonBuilder, ButtonStyle, InteractionType, ActivityType } = require('discord.js');
-const { entersState, AudioPlayerStatus, getVoiceConnection, createAudioPlayer, createAudioResource, joinVoiceChannel,  StreamType, NoSubscriberBehavior } = require('@discordjs/voice');
-
-const axios = require('axios');
-const fs = require('fs');
 
 client.on('ready', () => {
   console.log(`+ = = = = = = = = = = = = = = = = = = +`)
