@@ -8,8 +8,6 @@ Render で Discord Bot と HTTP サーバーを一緒に起動する Node.js の
 2. [server.js](server.js) がポート `3000` で HTTP リクエストを受け付けます。GET にはテキストを返し、POST では `type=wake` を処理します。
 3. 環境変数 `TOKEN` が設定されていれば [index.js](index.js) を読み込み、Discord に接続します。空の場合はプロセスが終了します。
 
-## インストール前に確認する点
+## 依存関係の確認
 
-- [package.json](package.json) の `discord.js` の行末に余分なカンマがあり、JSON として解析できません。
-
-現状のままでは起動まで進めないため、上記の余分なカンマを修正してから実行してください。
+リポジトリのルートで `npm pkg get dependencies` を実行すると、Bot を起動せずに依存パッケージの指定を確認できます。
