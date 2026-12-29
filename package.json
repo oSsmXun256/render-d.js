@@ -2,7 +2,7 @@
   "name": "render-d.js",
   "description": "render",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "server.js",
   "dependencies": {
     "axios": "^1.6.2",

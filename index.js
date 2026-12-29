@@ -9,7 +9,7 @@ const { ActionRowBuilder, MessageActionRow, ButtonBuilder, ButtonStyle, Interact
 client.on('ready', () => {
   console.log(`+ = = = = = = = = = = = = = = = = = = +`)
   console.log(`${client.user.tag} is online!`)
-  console.log(`${client.user.tag} Version.1.0.0`)
+  console.log(`${client.user.tag} Version.1.0.1`)
   console.log(`Discord.js@v14`)
   console.log(`+ = = = = = = = = = = = = = = = = = = +`)
   client.user.setPresence({ activities: [{ name: `Online!`, type: ActivityType.PLAYING }],
